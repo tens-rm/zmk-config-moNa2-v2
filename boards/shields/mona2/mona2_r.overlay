@@ -96,9 +96,13 @@
     /* axis-snap-threshold = <100>; */
 };
 
-/* マウス用は全レイヤーで有効 (active-layers = 0 がデフォルト) */
+/* トラックボール移動中は一時的に MOUSE レイヤー(4)を有効化。
+   roBa と同様、J/K/L の MB1/MB3/MB2 を使えるようにする。 */
 &mouse_runtime_input_processor {
-    /* 例: マウス感度初期値を Studio から調整したいだけならここで触らなくてOK */
+    temp-layer-enabled;
+    temp-layer = <4>;
+    temp-layer-activation-delay-ms = <100>;
+    temp-layer-deactivation-delay-ms = <500>;
 };
 
 /* ─────────────────────────────────────────────────────────────
