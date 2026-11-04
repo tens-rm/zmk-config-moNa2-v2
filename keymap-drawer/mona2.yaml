@@ -1,306 +1,306 @@
 layout: {zmk_keyboard: mona2}
 layers:
-  default_layer:
-  - "Q\nBT"
-  - "W"
-  - "E"
-  - "R"
-  - "T"
-  - "Y"
-  - "U"
-  - "I"
-  - "O"
-  - "P"
-  - "A"
-  - "S"
-  - "D"
-  - "F"
-  - "G"
-  - "-"
-  - "H"
-  - "J"
-  - "K"
-  - "L"
-  - ";"
-  - "Z\nLSHIFT"
-  - "X"
-  - "C"
-  - "V"
-  - "B"
-  - ":"
-  - ";"
-  - "N"
-  - "M"
-  - ","
-  - "DOT"
-  - "/"
-  - "LCTRL"
-  - "LGUI"
-  - "LALT"
-  - "MO3"
-  - "MO1"
-  - "SPACE\nLSHIFT"
-  - "MO5"
-  - "ENTER\nSYM"
-  - "PRTSC"
+  default:
+  - {t: Q, h: BT}
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - A
+  - S
+  - D
+  - F
+  - G
+  - '-'
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - {t: Z, h: LEFT SHIFT}
+  - X
+  - C
+  - V
+  - B
+  - ':'
+  - ;
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - LCTRL
+  - LEFT WIN
+  - LEFT ALT
+  - FUNC
+  - NUM_SC_SYM
+  - {t: SPACE, h: LEFT SHIFT}
+  - ARROW_SCROLL
+  - {t: ENTER, h: NUM_SYM}
+  - PRINTSCREEN
   NUM_SC_SYM:
-  - "1"
-  - "2"
-  - "3"
-  - "4"
-  - "5"
-  - "6"
-  - "7"
-  - "8"
-  - "9"
-  - "0"
-  - "C+A"
-  - "C+S"
-  - "C+D"
-  - "C+F"
-  - "LANG2"
-  - "▽"
-  - "~"
-  - "["
-  - "]"
-  - "-"
-  - "="
-  - "C+Z"
-  - "C+X"
-  - "C+C"
-  - "C+V"
-  - "LANG1"
-  - "▽"
-  - "▽"
-  - "\\"
-  - "'"
-  - ","
-  - "."
-  - "/"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "F12"
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - Ctl+A
+  - Ctl+S
+  - Ctl+D
+  - Ctl+F
+  - LANG2
+  - {t: ▽, type: trans}
+  - '~'
+  - '['
+  - ']'
+  - '-'
+  - '='
+  - Ctl+Z
+  - Ctl+X
+  - Ctl+C
+  - Ctl+V
+  - LANG1
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - \
+  - ''''
+  - ','
+  - .
+  - /
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F12
   NUM_SYM:
-  - "S+1"
-  - "S+2"
-  - "S+3"
-  - "S+4"
-  - "S+5"
-  - "S+6"
-  - "S+7"
-  - "S+8"
-  - "S+9"
-  - "S+0"
-  - "TAB"
-  - "—"
-  - "—"
-  - "BSPC"
-  - "LANG2"
-  - "—"
-  - "S+`"
-  - "S+["
-  - "S+]"
-  - "S+-"
-  - "S+="
-  - "ESC"
-  - "—"
-  - "—"
-  - "DELETE"
-  - "LANG1"
-  - "—"
-  - "—"
-  - "S+\\"
-  - "S+'"
-  - "S+,"
-  - "S+."
-  - "S+/"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
+  - Sft+1
+  - Sft+2
+  - Sft+3
+  - Sft+4
+  - Sft+5
+  - Sft+6
+  - Sft+7
+  - Sft+8
+  - Sft+9
+  - Sft+0
+  - TAB
+  - ''
+  - ''
+  - BACKSPACE
+  - LANG2
+  - ''
+  - Sft+`
+  - Sft+[
+  - Sft+]
+  - Sft+-
+  - Sft+=
+  - ESC
+  - ''
+  - ''
+  - DELETE
+  - LANG1
+  - ''
+  - ''
+  - Sft+\
+  - Sft+'
+  - Sft+,
+  - Sft+.
+  - Sft+/
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
   FUNC:
-  - "F1"
-  - "F2"
-  - "F3"
-  - "F4"
-  - "F5"
-  - "F6"
-  - "F7"
-  - "F8"
-  - "F9"
-  - "F10"
-  - "—"
-  - "—"
-  - "—"
-  - "—"
-  - "—"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "F11"
-  - "—"
-  - "—"
-  - "—"
-  - "—"
-  - "—"
-  - "—"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "—"
-  - "—"
-  - "—"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F11
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   MOUSE:
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "MCLK"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "MB1"
-  - "MCLK\nMO5"
-  - "MB2"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp MCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp MB1'
+  - {t: '&mkp MCLK', h: ARROW_SCROLL}
+  - '&mkp MB2'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   ARROW_SCROLL:
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "↑"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "←"
-  - "↓"
-  - "→"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - UP ARROW
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - LEFT ARROW
+  - DOWN ARROW
+  - RIGHT ARROW
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   BT:
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "BT0"
-  - "BT1"
-  - "BT2"
-  - "BT3"
-  - "BT4"
-  - "▽"
-  - "4"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "STUDIO"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "1"
-  - "2"
-  - "3"
-  - "▽"
-  - "▽"
-  - "BOOT"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "CLR"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "▽"
-  - "CLR_ALL"
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - {t: ▽, type: trans}
+  - '4'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&studio_unlock'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '1'
+  - '2'
+  - '3'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&bootloader'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - BT CLR
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - BT CLR ALL
 combos:
 - p: [11, 12]
   k: TAB
@@ -311,4 +311,4 @@ combos:
 - p: [20, 21]
   k: '"'
 - p: [24, 25]
-  k: =
+  k: '='
