@@ -1,624 +1,605 @@
-<svg width="642" height="1738" viewBox="0 0 642 1738" class="keymap" xmlns="http://www.w3.org/2000/svg">
-<style>text{font-family:Arial,"Noto Sans",sans-serif;fill:#222}.layer{font-size:17px;font-weight:700}.key{fill:#f7f7f7;stroke:#777;stroke-width:1.4}.label{font-size:11px;text-anchor:middle;dominant-baseline:middle}.small{font-size:9px}</style>
-<g transform="translate(0 0)"><text class="layer" x="32" y="24">default_layer</text>
-<rect class="key" x="32" y="82.488" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="96.488">Q</text>
-<text class="label small" x="51.5" y="111.488">BT</text>
-<rect class="key" x="75.12899999999999" y="66.621" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="86.121">W</text>
-<rect class="key" x="118.21499999999999" y="56" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="75.5">E</text>
-<rect class="key" x="161.344" y="61.676" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="81.176">R</text>
-<rect class="key" x="204.473" y="67.309" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="86.809">T</text>
-<rect class="key" x="397.67199999999997" y="67.352" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="86.852">Y</text>
-<rect class="key" x="440.75800000000004" y="61.719" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="81.219">U</text>
-<rect class="key" x="483.887" y="56.043" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="75.543">I</text>
-<rect class="key" x="527.0160000000001" y="66.664" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="86.164">O</text>
-<rect class="key" x="570.102" y="82.531" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="102.031">P</text>
-<rect class="key" x="32" y="125.574" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="145.074">A</text>
-<rect class="key" x="75.12899999999999" y="109.75" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="129.25">S</text>
-<rect class="key" x="118.21499999999999" y="99.12899999999999" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="118.62899999999999">D</text>
-<rect class="key" x="161.344" y="104.762" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="124.262">F</text>
-<rect class="key" x="204.473" y="110.438" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="129.938">G</text>
-<rect class="key" x="247.64499999999998" y="120.672" width="39" height="39" rx="4"/>
-<text class="label" x="267.145" y="140.172">S+G+S</text>
-<rect class="key" x="354.543" y="120.71499999999999" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="140.21499999999997">-</text>
-<rect class="key" x="397.67199999999997" y="110.481" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="129.981">H</text>
-<rect class="key" x="440.75800000000004" y="104.805" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="124.305">J</text>
-<rect class="key" x="483.887" y="99.172" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="118.672">K</text>
-<rect class="key" x="527.0160000000001" y="109.79299999999999" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="129.293">L</text>
-<rect class="key" x="570.102" y="125.617" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="145.11700000000002">;</text>
-<rect class="key" x="32" y="168.703" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="182.703">Z</text>
-<text class="label small" x="51.5" y="197.703">LSHIFT</text>
-<rect class="key" x="75.12899999999999" y="152.87900000000002" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="172.37900000000002">X</text>
-<rect class="key" x="118.21499999999999" y="142.21499999999997" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="161.71499999999997">C</text>
-<rect class="key" x="161.344" y="147.89100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="167.39100000000002">V</text>
-<rect class="key" x="204.473" y="153.524" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="173.024">B</text>
-<rect class="key" x="247.559" y="163.801" width="39" height="39" rx="4"/>
-<text class="label" x="267.05899999999997" y="183.301">:</text>
-<rect class="key" x="354.543" y="163.844" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="183.344">;</text>
-<rect class="key" x="397.67199999999997" y="153.567" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="173.067">N</text>
-<rect class="key" x="440.75800000000004" y="147.934" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="167.434">M</text>
-<rect class="key" x="483.887" y="142.25799999999998" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="161.75799999999998">,</text>
-<rect class="key" x="527.0160000000001" y="152.922" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="172.422">DOT</text>
-<rect class="key" x="570.102" y="168.74599999999998" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="188.24599999999998">/</text>
-<rect class="key" x="32" y="211.832" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="231.332">LCTRL</text>
-<rect class="key" x="75.12899999999999" y="195.965" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="215.465">LGUI</text>
-<rect class="key" x="118.172" y="185.30100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="137.672" y="204.80100000000002">LALT</text>
-<rect class="key" x="170.417" y="207.575" width="39" height="39" rx="4"/>
-<text class="label" x="189.917" y="227.075">MO3</text>
-<rect class="key" x="218.706" y="211.531" width="39" height="39" rx="4"/>
-<text class="label" x="238.206" y="231.031">MO1</text>
-<rect class="key" x="266.393" y="224.087" width="39" height="39" rx="4"/>
-<text class="label" x="285.893" y="238.087">SPACE</text>
-<text class="label small" x="285.893" y="253.087">LSHIFT</text>
-<rect class="key" x="335.53700000000003" y="224.13" width="39" height="39" rx="4"/>
-<text class="label" x="355.03700000000003" y="243.63">MO5</text>
-<rect class="key" x="382.794" y="211.488" width="39" height="39" rx="4"/>
-<text class="label" x="402.294" y="225.488">ENTER</text>
-<text class="label small" x="402.294" y="240.488">SYM</text>
-<rect class="key" x="570.102" y="211.875" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="231.375">PRTSC</text>
+<svg width="650" height="1858" viewBox="0 0 650 1858" class="keymap" xmlns="http://www.w3.org/2000/svg">
+<style>text{font-family:Arial,"Noto Sans",sans-serif;fill:#202124}.layer{font-size:18px;font-weight:700}.key{fill:#f7f8fa;stroke:#70757a;stroke-width:1.4}.label{font-size:12px;text-anchor:middle;dominant-baseline:middle}.small{font-size:9px}</style>
+<g transform="translate(0 52)"><text class="layer" x="28" y="24">default_layer</text>
+<rect class="key" x="28" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="103">Q</text><text class="label small" x="49" y="119">BT</text>
+<rect class="key" x="74" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="109">W</text>
+<rect class="key" x="120" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="109">E</text>
+<rect class="key" x="166" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="109">R</text>
+<rect class="key" x="212" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="109">T</text>
+<rect class="key" x="396" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="109">Y</text>
+<rect class="key" x="442" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="109">U</text>
+<rect class="key" x="488" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="109">I</text>
+<rect class="key" x="534" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="109">O</text>
+<rect class="key" x="580" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="109">P</text>
+<rect class="key" x="28" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="155">A</text>
+<rect class="key" x="74" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="155">S</text>
+<rect class="key" x="120" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="155">D</text>
+<rect class="key" x="166" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="155">F</text>
+<rect class="key" x="212" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="155">G</text>
+<rect class="key" x="350" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="155">-</text>
+<rect class="key" x="396" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="155">H</text>
+<rect class="key" x="442" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="155">J</text>
+<rect class="key" x="488" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="155">K</text>
+<rect class="key" x="534" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="155">L</text>
+<rect class="key" x="580" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="155">;</text>
+<rect class="key" x="28" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="195">Z</text><text class="label small" x="49" y="211">LSHIFT</text>
+<rect class="key" x="74" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="201">X</text>
+<rect class="key" x="120" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="201">C</text>
+<rect class="key" x="166" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="201">V</text>
+<rect class="key" x="212" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="201">B</text>
+<rect class="key" x="258" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="201">:</text>
+<rect class="key" x="350" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="201">;</text>
+<rect class="key" x="396" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="201">N</text>
+<rect class="key" x="442" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="201">M</text>
+<rect class="key" x="488" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="201">,</text>
+<rect class="key" x="534" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="201">DOT</text>
+<rect class="key" x="580" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="201">/</text>
+<rect class="key" x="28" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="247">LCTRL</text>
+<rect class="key" x="74" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="247">LGUI</text>
+<rect class="key" x="120" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="247">LALT</text>
+<rect class="key" x="166" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="247">MO3</text>
+<rect class="key" x="212" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="247">MO1</text>
+<rect class="key" x="258" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="241">SPACE</text><text class="label small" x="279" y="257">LSHIFT</text>
+<rect class="key" x="350" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="247">MO5</text>
+<rect class="key" x="396" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="241">ENTER</text><text class="label small" x="417" y="257">SYM</text>
+<rect class="key" x="580" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="247">PRTSC</text>
 </g>
-<g transform="translate(0 238)"><text class="layer" x="32" y="24">NUM_SC_SYM</text>
-<rect class="key" x="32" y="82.488" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="101.988">1</text>
-<rect class="key" x="75.12899999999999" y="66.621" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="86.121">2</text>
-<rect class="key" x="118.21499999999999" y="56" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="75.5">3</text>
-<rect class="key" x="161.344" y="61.676" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="81.176">4</text>
-<rect class="key" x="204.473" y="67.309" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="86.809">5</text>
-<rect class="key" x="397.67199999999997" y="67.352" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="86.852">6</text>
-<rect class="key" x="440.75800000000004" y="61.719" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="81.219">7</text>
-<rect class="key" x="483.887" y="56.043" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="75.543">8</text>
-<rect class="key" x="527.0160000000001" y="66.664" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="86.164">9</text>
-<rect class="key" x="570.102" y="82.531" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="102.031">0</text>
-<rect class="key" x="32" y="125.574" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="145.074">C+A</text>
-<rect class="key" x="75.12899999999999" y="109.75" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="129.25">C+S</text>
-<rect class="key" x="118.21499999999999" y="99.12899999999999" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="118.62899999999999">C+D</text>
-<rect class="key" x="161.344" y="104.762" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="124.262">C+F</text>
-<rect class="key" x="204.473" y="110.438" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="129.938">LANG2</text>
-<rect class="key" x="247.64499999999998" y="120.672" width="39" height="39" rx="4"/>
-<text class="label" x="267.145" y="140.172">▽</text>
-<rect class="key" x="354.543" y="120.71499999999999" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="140.21499999999997">▽</text>
-<rect class="key" x="397.67199999999997" y="110.481" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="129.981">~</text>
-<rect class="key" x="440.75800000000004" y="104.805" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="124.305">[</text>
-<rect class="key" x="483.887" y="99.172" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="118.672">]</text>
-<rect class="key" x="527.0160000000001" y="109.79299999999999" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="129.293">-</text>
-<rect class="key" x="570.102" y="125.617" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="145.11700000000002">=</text>
-<rect class="key" x="32" y="168.703" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="188.203">C+Z</text>
-<rect class="key" x="75.12899999999999" y="152.87900000000002" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="172.37900000000002">C+X</text>
-<rect class="key" x="118.21499999999999" y="142.21499999999997" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="161.71499999999997">C+C</text>
-<rect class="key" x="161.344" y="147.89100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="167.39100000000002">C+V</text>
-<rect class="key" x="204.473" y="153.524" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="173.024">LANG1</text>
-<rect class="key" x="247.559" y="163.801" width="39" height="39" rx="4"/>
-<text class="label" x="267.05899999999997" y="183.301">▽</text>
-<rect class="key" x="354.543" y="163.844" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="183.344">▽</text>
-<rect class="key" x="397.67199999999997" y="153.567" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="173.067">\</text>
-<rect class="key" x="440.75800000000004" y="147.934" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="167.434">'</text>
-<rect class="key" x="483.887" y="142.25799999999998" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="161.75799999999998">,</text>
-<rect class="key" x="527.0160000000001" y="152.922" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="172.422">.</text>
-<rect class="key" x="570.102" y="168.74599999999998" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="188.24599999999998">/</text>
-<rect class="key" x="32" y="211.832" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="231.332">▽</text>
-<rect class="key" x="75.12899999999999" y="195.965" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="215.465">▽</text>
-<rect class="key" x="118.172" y="185.30100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="137.672" y="204.80100000000002">▽</text>
-<rect class="key" x="170.417" y="207.575" width="39" height="39" rx="4"/>
-<text class="label" x="189.917" y="227.075">▽</text>
-<rect class="key" x="218.706" y="211.531" width="39" height="39" rx="4"/>
-<text class="label" x="238.206" y="231.031">▽</text>
-<rect class="key" x="266.393" y="224.087" width="39" height="39" rx="4"/>
-<text class="label" x="285.893" y="243.587">▽</text>
-<rect class="key" x="335.53700000000003" y="224.13" width="39" height="39" rx="4"/>
-<text class="label" x="355.03700000000003" y="243.63">▽</text>
-<rect class="key" x="382.794" y="211.488" width="39" height="39" rx="4"/>
-<text class="label" x="402.294" y="230.988">▽</text>
-<rect class="key" x="570.102" y="211.875" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="231.375">F12</text>
+<g transform="translate(0 310)"><text class="layer" x="28" y="24">NUM_SC_SYM</text>
+<rect class="key" x="28" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="109">1</text>
+<rect class="key" x="74" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="109">2</text>
+<rect class="key" x="120" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="109">3</text>
+<rect class="key" x="166" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="109">4</text>
+<rect class="key" x="212" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="109">5</text>
+<rect class="key" x="396" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="109">6</text>
+<rect class="key" x="442" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="109">7</text>
+<rect class="key" x="488" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="109">8</text>
+<rect class="key" x="534" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="109">9</text>
+<rect class="key" x="580" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="109">0</text>
+<rect class="key" x="28" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="155">C+A</text>
+<rect class="key" x="74" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="155">C+S</text>
+<rect class="key" x="120" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="155">C+D</text>
+<rect class="key" x="166" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="155">C+F</text>
+<rect class="key" x="212" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="155">LANG2</text>
+<rect class="key" x="350" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="155">▽</text>
+<rect class="key" x="396" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="155">~</text>
+<rect class="key" x="442" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="155">[</text>
+<rect class="key" x="488" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="155">]</text>
+<rect class="key" x="534" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="155">-</text>
+<rect class="key" x="580" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="155">=</text>
+<rect class="key" x="28" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="201">C+Z</text>
+<rect class="key" x="74" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="201">C+X</text>
+<rect class="key" x="120" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="201">C+C</text>
+<rect class="key" x="166" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="201">C+V</text>
+<rect class="key" x="212" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="201">LANG1</text>
+<rect class="key" x="258" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="201">▽</text>
+<rect class="key" x="350" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="201">▽</text>
+<rect class="key" x="396" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="201">\</text>
+<rect class="key" x="442" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="201">'</text>
+<rect class="key" x="488" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="201">,</text>
+<rect class="key" x="534" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="201">.</text>
+<rect class="key" x="580" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="201">/</text>
+<rect class="key" x="28" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="247">▽</text>
+<rect class="key" x="74" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="247">▽</text>
+<rect class="key" x="120" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="247">▽</text>
+<rect class="key" x="166" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="247">▽</text>
+<rect class="key" x="212" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="247">▽</text>
+<rect class="key" x="258" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="247">▽</text>
+<rect class="key" x="350" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="247">▽</text>
+<rect class="key" x="396" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="247">▽</text>
+<rect class="key" x="580" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="247">F12</text>
 </g>
-<g transform="translate(0 476)"><text class="layer" x="32" y="24">NUM_SYM</text>
-<rect class="key" x="32" y="82.488" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="101.988">S+1</text>
-<rect class="key" x="75.12899999999999" y="66.621" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="86.121">S+2</text>
-<rect class="key" x="118.21499999999999" y="56" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="75.5">S+3</text>
-<rect class="key" x="161.344" y="61.676" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="81.176">S+4</text>
-<rect class="key" x="204.473" y="67.309" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="86.809">S+5</text>
-<rect class="key" x="397.67199999999997" y="67.352" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="86.852">S+6</text>
-<rect class="key" x="440.75800000000004" y="61.719" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="81.219">S+7</text>
-<rect class="key" x="483.887" y="56.043" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="75.543">S+8</text>
-<rect class="key" x="527.0160000000001" y="66.664" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="86.164">S+9</text>
-<rect class="key" x="570.102" y="82.531" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="102.031">S+0</text>
-<rect class="key" x="32" y="125.574" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="145.074">TAB</text>
-<rect class="key" x="75.12899999999999" y="109.75" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="129.25">—</text>
-<rect class="key" x="118.21499999999999" y="99.12899999999999" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="118.62899999999999">—</text>
-<rect class="key" x="161.344" y="104.762" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="124.262">BSPC</text>
-<rect class="key" x="204.473" y="110.438" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="129.938">LANG2</text>
-<rect class="key" x="247.64499999999998" y="120.672" width="39" height="39" rx="4"/>
-<text class="label" x="267.145" y="140.172">—</text>
-<rect class="key" x="354.543" y="120.71499999999999" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="140.21499999999997">—</text>
-<rect class="key" x="397.67199999999997" y="110.481" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="129.981">S+`</text>
-<rect class="key" x="440.75800000000004" y="104.805" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="124.305">S+[</text>
-<rect class="key" x="483.887" y="99.172" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="118.672">S+]</text>
-<rect class="key" x="527.0160000000001" y="109.79299999999999" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="129.293">S+-</text>
-<rect class="key" x="570.102" y="125.617" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="145.11700000000002">S+=</text>
-<rect class="key" x="32" y="168.703" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="188.203">ESC</text>
-<rect class="key" x="75.12899999999999" y="152.87900000000002" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="172.37900000000002">—</text>
-<rect class="key" x="118.21499999999999" y="142.21499999999997" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="161.71499999999997">—</text>
-<rect class="key" x="161.344" y="147.89100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="167.39100000000002">DELETE</text>
-<rect class="key" x="204.473" y="153.524" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="173.024">LANG1</text>
-<rect class="key" x="247.559" y="163.801" width="39" height="39" rx="4"/>
-<text class="label" x="267.05899999999997" y="183.301">—</text>
-<rect class="key" x="354.543" y="163.844" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="183.344">—</text>
-<rect class="key" x="397.67199999999997" y="153.567" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="173.067">S+\</text>
-<rect class="key" x="440.75800000000004" y="147.934" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="167.434">S+'</text>
-<rect class="key" x="483.887" y="142.25799999999998" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="161.75799999999998">S+,</text>
-<rect class="key" x="527.0160000000001" y="152.922" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="172.422">S+.</text>
-<rect class="key" x="570.102" y="168.74599999999998" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="188.24599999999998">S+/</text>
-<rect class="key" x="32" y="211.832" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="231.332">▽</text>
-<rect class="key" x="75.12899999999999" y="195.965" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="215.465">▽</text>
-<rect class="key" x="118.172" y="185.30100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="137.672" y="204.80100000000002">▽</text>
-<rect class="key" x="170.417" y="207.575" width="39" height="39" rx="4"/>
-<text class="label" x="189.917" y="227.075">▽</text>
-<rect class="key" x="218.706" y="211.531" width="39" height="39" rx="4"/>
-<text class="label" x="238.206" y="231.031">▽</text>
-<rect class="key" x="266.393" y="224.087" width="39" height="39" rx="4"/>
-<text class="label" x="285.893" y="243.587">▽</text>
-<rect class="key" x="335.53700000000003" y="224.13" width="39" height="39" rx="4"/>
-<text class="label" x="355.03700000000003" y="243.63">▽</text>
-<rect class="key" x="382.794" y="211.488" width="39" height="39" rx="4"/>
-<text class="label" x="402.294" y="230.988">▽</text>
-<rect class="key" x="570.102" y="211.875" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="231.375">▽</text>
+<g transform="translate(0 568)"><text class="layer" x="28" y="24">NUM_SYM</text>
+<rect class="key" x="28" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="109">S+1</text>
+<rect class="key" x="74" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="109">S+2</text>
+<rect class="key" x="120" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="109">S+3</text>
+<rect class="key" x="166" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="109">S+4</text>
+<rect class="key" x="212" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="109">S+5</text>
+<rect class="key" x="396" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="109">S+6</text>
+<rect class="key" x="442" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="109">S+7</text>
+<rect class="key" x="488" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="109">S+8</text>
+<rect class="key" x="534" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="109">S+9</text>
+<rect class="key" x="580" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="109">S+0</text>
+<rect class="key" x="28" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="155">TAB</text>
+<rect class="key" x="74" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="155">—</text>
+<rect class="key" x="120" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="155">—</text>
+<rect class="key" x="166" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="155">BSPC</text>
+<rect class="key" x="212" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="155">LANG2</text>
+<rect class="key" x="350" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="155">—</text>
+<rect class="key" x="396" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="155">S+`</text>
+<rect class="key" x="442" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="155">S+[</text>
+<rect class="key" x="488" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="155">S+]</text>
+<rect class="key" x="534" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="155">S+-</text>
+<rect class="key" x="580" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="155">S+=</text>
+<rect class="key" x="28" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="201">ESC</text>
+<rect class="key" x="74" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="201">—</text>
+<rect class="key" x="120" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="201">—</text>
+<rect class="key" x="166" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="201">DELETE</text>
+<rect class="key" x="212" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="201">LANG1</text>
+<rect class="key" x="258" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="201">—</text>
+<rect class="key" x="350" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="201">—</text>
+<rect class="key" x="396" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="201">S+\</text>
+<rect class="key" x="442" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="201">S+'</text>
+<rect class="key" x="488" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="201">S+,</text>
+<rect class="key" x="534" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="201">S+.</text>
+<rect class="key" x="580" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="201">S+/</text>
+<rect class="key" x="28" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="247">▽</text>
+<rect class="key" x="74" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="247">▽</text>
+<rect class="key" x="120" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="247">▽</text>
+<rect class="key" x="166" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="247">▽</text>
+<rect class="key" x="212" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="247">▽</text>
+<rect class="key" x="258" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="247">▽</text>
+<rect class="key" x="350" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="247">▽</text>
+<rect class="key" x="396" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="247">▽</text>
+<rect class="key" x="580" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="247">▽</text>
 </g>
-<g transform="translate(0 714)"><text class="layer" x="32" y="24">FUNC</text>
-<rect class="key" x="32" y="82.488" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="101.988">F1</text>
-<rect class="key" x="75.12899999999999" y="66.621" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="86.121">F2</text>
-<rect class="key" x="118.21499999999999" y="56" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="75.5">F3</text>
-<rect class="key" x="161.344" y="61.676" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="81.176">F4</text>
-<rect class="key" x="204.473" y="67.309" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="86.809">F5</text>
-<rect class="key" x="397.67199999999997" y="67.352" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="86.852">F6</text>
-<rect class="key" x="440.75800000000004" y="61.719" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="81.219">F7</text>
-<rect class="key" x="483.887" y="56.043" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="75.543">F8</text>
-<rect class="key" x="527.0160000000001" y="66.664" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="86.164">F9</text>
-<rect class="key" x="570.102" y="82.531" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="102.031">F10</text>
-<rect class="key" x="32" y="125.574" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="145.074">—</text>
-<rect class="key" x="75.12899999999999" y="109.75" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="129.25">—</text>
-<rect class="key" x="118.21499999999999" y="99.12899999999999" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="118.62899999999999">—</text>
-<rect class="key" x="161.344" y="104.762" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="124.262">—</text>
-<rect class="key" x="204.473" y="110.438" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="129.938">—</text>
-<rect class="key" x="247.64499999999998" y="120.672" width="39" height="39" rx="4"/>
-<text class="label" x="267.145" y="140.172">—</text>
-<rect class="key" x="354.543" y="120.71499999999999" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="140.21499999999997">▽</text>
-<rect class="key" x="397.67199999999997" y="110.481" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="129.981">▽</text>
-<rect class="key" x="440.75800000000004" y="104.805" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="124.305">▽</text>
-<rect class="key" x="483.887" y="99.172" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="118.672">▽</text>
-<rect class="key" x="527.0160000000001" y="109.79299999999999" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="129.293">▽</text>
-<rect class="key" x="570.102" y="125.617" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="145.11700000000002">F11</text>
-<rect class="key" x="32" y="168.703" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="188.203">—</text>
-<rect class="key" x="75.12899999999999" y="152.87900000000002" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="172.37900000000002">—</text>
-<rect class="key" x="118.21499999999999" y="142.21499999999997" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="161.71499999999997">—</text>
-<rect class="key" x="161.344" y="147.89100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="167.39100000000002">—</text>
-<rect class="key" x="204.473" y="153.524" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="173.024">—</text>
-<rect class="key" x="247.559" y="163.801" width="39" height="39" rx="4"/>
-<text class="label" x="267.05899999999997" y="183.301">—</text>
-<rect class="key" x="354.543" y="163.844" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="183.344">▽</text>
-<rect class="key" x="397.67199999999997" y="153.567" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="173.067">▽</text>
-<rect class="key" x="440.75800000000004" y="147.934" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="167.434">▽</text>
-<rect class="key" x="483.887" y="142.25799999999998" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="161.75799999999998">▽</text>
-<rect class="key" x="527.0160000000001" y="152.922" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="172.422">▽</text>
-<rect class="key" x="570.102" y="168.74599999999998" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="188.24599999999998">▽</text>
-<rect class="key" x="32" y="211.832" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="231.332">—</text>
-<rect class="key" x="75.12899999999999" y="195.965" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="215.465">—</text>
-<rect class="key" x="118.172" y="185.30100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="137.672" y="204.80100000000002">—</text>
-<rect class="key" x="170.417" y="207.575" width="39" height="39" rx="4"/>
-<text class="label" x="189.917" y="227.075">▽</text>
-<rect class="key" x="218.706" y="211.531" width="39" height="39" rx="4"/>
-<text class="label" x="238.206" y="231.031">▽</text>
-<rect class="key" x="266.393" y="224.087" width="39" height="39" rx="4"/>
-<text class="label" x="285.893" y="243.587">▽</text>
-<rect class="key" x="335.53700000000003" y="224.13" width="39" height="39" rx="4"/>
-<text class="label" x="355.03700000000003" y="243.63">▽</text>
-<rect class="key" x="382.794" y="211.488" width="39" height="39" rx="4"/>
-<text class="label" x="402.294" y="230.988">▽</text>
-<rect class="key" x="570.102" y="211.875" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="231.375">▽</text>
+<g transform="translate(0 826)"><text class="layer" x="28" y="24">FUNC</text>
+<rect class="key" x="28" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="109">F1</text>
+<rect class="key" x="74" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="109">F2</text>
+<rect class="key" x="120" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="109">F3</text>
+<rect class="key" x="166" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="109">F4</text>
+<rect class="key" x="212" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="109">F5</text>
+<rect class="key" x="396" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="109">F6</text>
+<rect class="key" x="442" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="109">F7</text>
+<rect class="key" x="488" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="109">F8</text>
+<rect class="key" x="534" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="109">F9</text>
+<rect class="key" x="580" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="109">F10</text>
+<rect class="key" x="28" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="155">—</text>
+<rect class="key" x="74" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="155">—</text>
+<rect class="key" x="120" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="155">—</text>
+<rect class="key" x="166" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="155">—</text>
+<rect class="key" x="212" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="155">—</text>
+<rect class="key" x="350" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="155">▽</text>
+<rect class="key" x="396" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="155">▽</text>
+<rect class="key" x="442" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="155">▽</text>
+<rect class="key" x="488" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="155">▽</text>
+<rect class="key" x="534" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="155">▽</text>
+<rect class="key" x="580" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="155">F11</text>
+<rect class="key" x="28" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="201">—</text>
+<rect class="key" x="74" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="201">—</text>
+<rect class="key" x="120" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="201">—</text>
+<rect class="key" x="166" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="201">—</text>
+<rect class="key" x="212" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="201">—</text>
+<rect class="key" x="258" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="201">—</text>
+<rect class="key" x="350" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="201">▽</text>
+<rect class="key" x="396" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="201">▽</text>
+<rect class="key" x="442" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="201">▽</text>
+<rect class="key" x="488" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="201">▽</text>
+<rect class="key" x="534" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="201">▽</text>
+<rect class="key" x="580" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="201">▽</text>
+<rect class="key" x="28" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="247">—</text>
+<rect class="key" x="74" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="247">—</text>
+<rect class="key" x="120" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="247">—</text>
+<rect class="key" x="166" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="247">▽</text>
+<rect class="key" x="212" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="247">▽</text>
+<rect class="key" x="258" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="247">▽</text>
+<rect class="key" x="350" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="247">▽</text>
+<rect class="key" x="396" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="247">▽</text>
+<rect class="key" x="580" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="247">▽</text>
 </g>
-<g transform="translate(0 952)"><text class="layer" x="32" y="24">MOUSE</text>
-<rect class="key" x="32" y="82.488" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="101.988">▽</text>
-<rect class="key" x="75.12899999999999" y="66.621" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="86.121">▽</text>
-<rect class="key" x="118.21499999999999" y="56" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="75.5">▽</text>
-<rect class="key" x="161.344" y="61.676" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="81.176">▽</text>
-<rect class="key" x="204.473" y="67.309" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="86.809">▽</text>
-<rect class="key" x="397.67199999999997" y="67.352" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="86.852">▽</text>
-<rect class="key" x="440.75800000000004" y="61.719" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="81.219">▽</text>
-<rect class="key" x="483.887" y="56.043" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="75.543">MCLK</text>
-<rect class="key" x="527.0160000000001" y="66.664" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="86.164">▽</text>
-<rect class="key" x="570.102" y="82.531" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="102.031">▽</text>
-<rect class="key" x="32" y="125.574" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="145.074">▽</text>
-<rect class="key" x="75.12899999999999" y="109.75" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="129.25">▽</text>
-<rect class="key" x="118.21499999999999" y="99.12899999999999" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="118.62899999999999">▽</text>
-<rect class="key" x="161.344" y="104.762" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="124.262">▽</text>
-<rect class="key" x="204.473" y="110.438" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="129.938">▽</text>
-<rect class="key" x="247.64499999999998" y="120.672" width="39" height="39" rx="4"/>
-<text class="label" x="267.145" y="140.172">▽</text>
-<rect class="key" x="354.543" y="120.71499999999999" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="140.21499999999997">▽</text>
-<rect class="key" x="397.67199999999997" y="110.481" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="129.981">▽</text>
-<rect class="key" x="440.75800000000004" y="104.805" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="124.305">MB1</text>
-<rect class="key" x="483.887" y="99.172" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="113.172">MCLK</text>
-<text class="label small" x="503.387" y="128.172">MO5</text>
-<rect class="key" x="527.0160000000001" y="109.79299999999999" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="129.293">MB2</text>
-<rect class="key" x="570.102" y="125.617" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="145.11700000000002">▽</text>
-<rect class="key" x="32" y="168.703" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="188.203">▽</text>
-<rect class="key" x="75.12899999999999" y="152.87900000000002" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="172.37900000000002">▽</text>
-<rect class="key" x="118.21499999999999" y="142.21499999999997" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="161.71499999999997">▽</text>
-<rect class="key" x="161.344" y="147.89100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="167.39100000000002">▽</text>
-<rect class="key" x="204.473" y="153.524" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="173.024">▽</text>
-<rect class="key" x="247.559" y="163.801" width="39" height="39" rx="4"/>
-<text class="label" x="267.05899999999997" y="183.301">▽</text>
-<rect class="key" x="354.543" y="163.844" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="183.344">▽</text>
-<rect class="key" x="397.67199999999997" y="153.567" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="173.067">▽</text>
-<rect class="key" x="440.75800000000004" y="147.934" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="167.434">▽</text>
-<rect class="key" x="483.887" y="142.25799999999998" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="161.75799999999998">▽</text>
-<rect class="key" x="527.0160000000001" y="152.922" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="172.422">▽</text>
-<rect class="key" x="570.102" y="168.74599999999998" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="188.24599999999998">▽</text>
-<rect class="key" x="32" y="211.832" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="231.332">▽</text>
-<rect class="key" x="75.12899999999999" y="195.965" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="215.465">▽</text>
-<rect class="key" x="118.172" y="185.30100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="137.672" y="204.80100000000002">▽</text>
-<rect class="key" x="170.417" y="207.575" width="39" height="39" rx="4"/>
-<text class="label" x="189.917" y="227.075">▽</text>
-<rect class="key" x="218.706" y="211.531" width="39" height="39" rx="4"/>
-<text class="label" x="238.206" y="231.031">▽</text>
-<rect class="key" x="266.393" y="224.087" width="39" height="39" rx="4"/>
-<text class="label" x="285.893" y="243.587">▽</text>
-<rect class="key" x="335.53700000000003" y="224.13" width="39" height="39" rx="4"/>
-<text class="label" x="355.03700000000003" y="243.63">▽</text>
-<rect class="key" x="382.794" y="211.488" width="39" height="39" rx="4"/>
-<text class="label" x="402.294" y="230.988">▽</text>
-<rect class="key" x="570.102" y="211.875" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="231.375">▽</text>
+<g transform="translate(0 1084)"><text class="layer" x="28" y="24">MOUSE</text>
+<rect class="key" x="28" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="109">▽</text>
+<rect class="key" x="74" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="109">▽</text>
+<rect class="key" x="120" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="109">▽</text>
+<rect class="key" x="166" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="109">▽</text>
+<rect class="key" x="212" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="109">▽</text>
+<rect class="key" x="396" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="109">▽</text>
+<rect class="key" x="442" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="109">▽</text>
+<rect class="key" x="488" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="109">MCLK</text>
+<rect class="key" x="534" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="109">▽</text>
+<rect class="key" x="580" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="109">▽</text>
+<rect class="key" x="28" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="155">▽</text>
+<rect class="key" x="74" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="155">▽</text>
+<rect class="key" x="120" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="155">▽</text>
+<rect class="key" x="166" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="155">▽</text>
+<rect class="key" x="212" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="155">▽</text>
+<rect class="key" x="350" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="155">▽</text>
+<rect class="key" x="396" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="155">▽</text>
+<rect class="key" x="442" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="155">MB1</text>
+<rect class="key" x="488" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="149">MCLK</text><text class="label small" x="509" y="165">MO5</text>
+<rect class="key" x="534" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="155">MB2</text>
+<rect class="key" x="580" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="155">▽</text>
+<rect class="key" x="28" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="201">▽</text>
+<rect class="key" x="74" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="201">▽</text>
+<rect class="key" x="120" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="201">▽</text>
+<rect class="key" x="166" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="201">▽</text>
+<rect class="key" x="212" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="201">▽</text>
+<rect class="key" x="258" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="201">▽</text>
+<rect class="key" x="350" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="201">▽</text>
+<rect class="key" x="396" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="201">▽</text>
+<rect class="key" x="442" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="201">▽</text>
+<rect class="key" x="488" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="201">▽</text>
+<rect class="key" x="534" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="201">▽</text>
+<rect class="key" x="580" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="201">▽</text>
+<rect class="key" x="28" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="247">▽</text>
+<rect class="key" x="74" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="247">▽</text>
+<rect class="key" x="120" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="247">▽</text>
+<rect class="key" x="166" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="247">▽</text>
+<rect class="key" x="212" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="247">▽</text>
+<rect class="key" x="258" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="247">▽</text>
+<rect class="key" x="350" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="247">▽</text>
+<rect class="key" x="396" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="247">▽</text>
+<rect class="key" x="580" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="247">▽</text>
 </g>
-<g transform="translate(0 1190)"><text class="layer" x="32" y="24">ARROW_SCROLL</text>
-<rect class="key" x="32" y="82.488" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="101.988">▽</text>
-<rect class="key" x="75.12899999999999" y="66.621" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="86.121">▽</text>
-<rect class="key" x="118.21499999999999" y="56" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="75.5">▽</text>
-<rect class="key" x="161.344" y="61.676" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="81.176">▽</text>
-<rect class="key" x="204.473" y="67.309" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="86.809">▽</text>
-<rect class="key" x="397.67199999999997" y="67.352" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="86.852">▽</text>
-<rect class="key" x="440.75800000000004" y="61.719" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="81.219">▽</text>
-<rect class="key" x="483.887" y="56.043" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="75.543">↑</text>
-<rect class="key" x="527.0160000000001" y="66.664" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="86.164">▽</text>
-<rect class="key" x="570.102" y="82.531" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="102.031">▽</text>
-<rect class="key" x="32" y="125.574" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="145.074">▽</text>
-<rect class="key" x="75.12899999999999" y="109.75" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="129.25">▽</text>
-<rect class="key" x="118.21499999999999" y="99.12899999999999" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="118.62899999999999">▽</text>
-<rect class="key" x="161.344" y="104.762" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="124.262">▽</text>
-<rect class="key" x="204.473" y="110.438" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="129.938">▽</text>
-<rect class="key" x="247.64499999999998" y="120.672" width="39" height="39" rx="4"/>
-<text class="label" x="267.145" y="140.172">▽</text>
-<rect class="key" x="354.543" y="120.71499999999999" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="140.21499999999997">▽</text>
-<rect class="key" x="397.67199999999997" y="110.481" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="129.981">▽</text>
-<rect class="key" x="440.75800000000004" y="104.805" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="124.305">←</text>
-<rect class="key" x="483.887" y="99.172" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="118.672">↓</text>
-<rect class="key" x="527.0160000000001" y="109.79299999999999" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="129.293">→</text>
-<rect class="key" x="570.102" y="125.617" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="145.11700000000002">▽</text>
-<rect class="key" x="32" y="168.703" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="188.203">▽</text>
-<rect class="key" x="75.12899999999999" y="152.87900000000002" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="172.37900000000002">▽</text>
-<rect class="key" x="118.21499999999999" y="142.21499999999997" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="161.71499999999997">▽</text>
-<rect class="key" x="161.344" y="147.89100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="167.39100000000002">▽</text>
-<rect class="key" x="204.473" y="153.524" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="173.024">▽</text>
-<rect class="key" x="247.559" y="163.801" width="39" height="39" rx="4"/>
-<text class="label" x="267.05899999999997" y="183.301">▽</text>
-<rect class="key" x="354.543" y="163.844" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="183.344">▽</text>
-<rect class="key" x="397.67199999999997" y="153.567" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="173.067">▽</text>
-<rect class="key" x="440.75800000000004" y="147.934" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="167.434">▽</text>
-<rect class="key" x="483.887" y="142.25799999999998" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="161.75799999999998">▽</text>
-<rect class="key" x="527.0160000000001" y="152.922" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="172.422">▽</text>
-<rect class="key" x="570.102" y="168.74599999999998" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="188.24599999999998">▽</text>
-<rect class="key" x="32" y="211.832" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="231.332">▽</text>
-<rect class="key" x="75.12899999999999" y="195.965" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="215.465">▽</text>
-<rect class="key" x="118.172" y="185.30100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="137.672" y="204.80100000000002">▽</text>
-<rect class="key" x="170.417" y="207.575" width="39" height="39" rx="4"/>
-<text class="label" x="189.917" y="227.075">▽</text>
-<rect class="key" x="218.706" y="211.531" width="39" height="39" rx="4"/>
-<text class="label" x="238.206" y="231.031">▽</text>
-<rect class="key" x="266.393" y="224.087" width="39" height="39" rx="4"/>
-<text class="label" x="285.893" y="243.587">▽</text>
-<rect class="key" x="335.53700000000003" y="224.13" width="39" height="39" rx="4"/>
-<text class="label" x="355.03700000000003" y="243.63">▽</text>
-<rect class="key" x="382.794" y="211.488" width="39" height="39" rx="4"/>
-<text class="label" x="402.294" y="230.988">▽</text>
-<rect class="key" x="570.102" y="211.875" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="231.375">▽</text>
+<g transform="translate(0 1342)"><text class="layer" x="28" y="24">ARROW_SCROLL</text>
+<rect class="key" x="28" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="109">▽</text>
+<rect class="key" x="74" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="109">▽</text>
+<rect class="key" x="120" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="109">▽</text>
+<rect class="key" x="166" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="109">▽</text>
+<rect class="key" x="212" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="109">▽</text>
+<rect class="key" x="396" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="109">▽</text>
+<rect class="key" x="442" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="109">▽</text>
+<rect class="key" x="488" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="109">↑</text>
+<rect class="key" x="534" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="109">▽</text>
+<rect class="key" x="580" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="109">▽</text>
+<rect class="key" x="28" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="155">▽</text>
+<rect class="key" x="74" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="155">▽</text>
+<rect class="key" x="120" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="155">▽</text>
+<rect class="key" x="166" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="155">▽</text>
+<rect class="key" x="212" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="155">▽</text>
+<rect class="key" x="350" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="155">▽</text>
+<rect class="key" x="396" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="155">▽</text>
+<rect class="key" x="442" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="155">←</text>
+<rect class="key" x="488" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="155">↓</text>
+<rect class="key" x="534" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="155">→</text>
+<rect class="key" x="580" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="155">▽</text>
+<rect class="key" x="28" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="201">▽</text>
+<rect class="key" x="74" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="201">▽</text>
+<rect class="key" x="120" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="201">▽</text>
+<rect class="key" x="166" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="201">▽</text>
+<rect class="key" x="212" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="201">▽</text>
+<rect class="key" x="258" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="201">▽</text>
+<rect class="key" x="350" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="201">▽</text>
+<rect class="key" x="396" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="201">▽</text>
+<rect class="key" x="442" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="201">▽</text>
+<rect class="key" x="488" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="201">▽</text>
+<rect class="key" x="534" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="201">▽</text>
+<rect class="key" x="580" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="201">▽</text>
+<rect class="key" x="28" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="247">▽</text>
+<rect class="key" x="74" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="247">▽</text>
+<rect class="key" x="120" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="247">▽</text>
+<rect class="key" x="166" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="247">▽</text>
+<rect class="key" x="212" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="247">▽</text>
+<rect class="key" x="258" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="247">▽</text>
+<rect class="key" x="350" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="247">▽</text>
+<rect class="key" x="396" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="247">▽</text>
+<rect class="key" x="580" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="247">▽</text>
 </g>
-<g transform="translate(0 1428)"><text class="layer" x="32" y="24">BT</text>
-<rect class="key" x="32" y="82.488" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="101.988">▽</text>
-<rect class="key" x="75.12899999999999" y="66.621" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="86.121">▽</text>
-<rect class="key" x="118.21499999999999" y="56" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="75.5">▽</text>
-<rect class="key" x="161.344" y="61.676" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="81.176">▽</text>
-<rect class="key" x="204.473" y="67.309" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="86.809">▽</text>
-<rect class="key" x="397.67199999999997" y="67.352" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="86.852">BT0</text>
-<rect class="key" x="440.75800000000004" y="61.719" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="81.219">BT1</text>
-<rect class="key" x="483.887" y="56.043" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="75.543">BT2</text>
-<rect class="key" x="527.0160000000001" y="66.664" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="86.164">BT3</text>
-<rect class="key" x="570.102" y="82.531" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="102.031">BT4</text>
-<rect class="key" x="32" y="125.574" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="145.074">▽</text>
-<rect class="key" x="75.12899999999999" y="109.75" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="129.25">4</text>
-<rect class="key" x="118.21499999999999" y="99.12899999999999" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="118.62899999999999">▽</text>
-<rect class="key" x="161.344" y="104.762" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="124.262">▽</text>
-<rect class="key" x="204.473" y="110.438" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="129.938">▽</text>
-<rect class="key" x="247.64499999999998" y="120.672" width="39" height="39" rx="4"/>
-<text class="label" x="267.145" y="140.172">▽</text>
-<rect class="key" x="354.543" y="120.71499999999999" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="140.21499999999997">▽</text>
-<rect class="key" x="397.67199999999997" y="110.481" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="129.981">STUDIO</text>
-<rect class="key" x="440.75800000000004" y="104.805" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="124.305">▽</text>
-<rect class="key" x="483.887" y="99.172" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="118.672">▽</text>
-<rect class="key" x="527.0160000000001" y="109.79299999999999" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="129.293">▽</text>
-<rect class="key" x="570.102" y="125.617" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="145.11700000000002">▽</text>
-<rect class="key" x="32" y="168.703" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="188.203">▽</text>
-<rect class="key" x="75.12899999999999" y="152.87900000000002" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="172.37900000000002">1</text>
-<rect class="key" x="118.21499999999999" y="142.21499999999997" width="39" height="39" rx="4"/>
-<text class="label" x="137.71499999999997" y="161.71499999999997">2</text>
-<rect class="key" x="161.344" y="147.89100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="180.844" y="167.39100000000002">3</text>
-<rect class="key" x="204.473" y="153.524" width="39" height="39" rx="4"/>
-<text class="label" x="223.973" y="173.024">▽</text>
-<rect class="key" x="247.559" y="163.801" width="39" height="39" rx="4"/>
-<text class="label" x="267.05899999999997" y="183.301">▽</text>
-<rect class="key" x="354.543" y="163.844" width="39" height="39" rx="4"/>
-<text class="label" x="374.043" y="183.344">BOOT</text>
-<rect class="key" x="397.67199999999997" y="153.567" width="39" height="39" rx="4"/>
-<text class="label" x="417.17199999999997" y="173.067">▽</text>
-<rect class="key" x="440.75800000000004" y="147.934" width="39" height="39" rx="4"/>
-<text class="label" x="460.25800000000004" y="167.434">▽</text>
-<rect class="key" x="483.887" y="142.25799999999998" width="39" height="39" rx="4"/>
-<text class="label" x="503.387" y="161.75799999999998">▽</text>
-<rect class="key" x="527.0160000000001" y="152.922" width="39" height="39" rx="4"/>
-<text class="label" x="546.5160000000001" y="172.422">▽</text>
-<rect class="key" x="570.102" y="168.74599999999998" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="188.24599999999998">CLR</text>
-<rect class="key" x="32" y="211.832" width="39" height="39" rx="4"/>
-<text class="label" x="51.5" y="231.332">▽</text>
-<rect class="key" x="75.12899999999999" y="195.965" width="39" height="39" rx="4"/>
-<text class="label" x="94.62899999999999" y="215.465">▽</text>
-<rect class="key" x="118.172" y="185.30100000000002" width="39" height="39" rx="4"/>
-<text class="label" x="137.672" y="204.80100000000002">▽</text>
-<rect class="key" x="170.417" y="207.575" width="39" height="39" rx="4"/>
-<text class="label" x="189.917" y="227.075">▽</text>
-<rect class="key" x="218.706" y="211.531" width="39" height="39" rx="4"/>
-<text class="label" x="238.206" y="231.031">▽</text>
-<rect class="key" x="266.393" y="224.087" width="39" height="39" rx="4"/>
-<text class="label" x="285.893" y="243.587">▽</text>
-<rect class="key" x="335.53700000000003" y="224.13" width="39" height="39" rx="4"/>
-<text class="label" x="355.03700000000003" y="243.63">▽</text>
-<rect class="key" x="382.794" y="211.488" width="39" height="39" rx="4"/>
-<text class="label" x="402.294" y="230.988">▽</text>
-<rect class="key" x="570.102" y="211.875" width="39" height="39" rx="4"/>
-<text class="label" x="589.602" y="231.375">CLR_ALL</text>
+<g transform="translate(0 1600)"><text class="layer" x="28" y="24">BT</text>
+<rect class="key" x="28" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="109">▽</text>
+<rect class="key" x="74" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="109">▽</text>
+<rect class="key" x="120" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="109">▽</text>
+<rect class="key" x="166" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="109">▽</text>
+<rect class="key" x="212" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="109">▽</text>
+<rect class="key" x="396" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="109">BT0</text>
+<rect class="key" x="442" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="109">BT1</text>
+<rect class="key" x="488" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="109">BT2</text>
+<rect class="key" x="534" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="109">BT3</text>
+<rect class="key" x="580" y="88" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="109">BT4</text>
+<rect class="key" x="28" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="155">▽</text>
+<rect class="key" x="74" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="155">4</text>
+<rect class="key" x="120" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="155">▽</text>
+<rect class="key" x="166" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="155">▽</text>
+<rect class="key" x="212" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="155">▽</text>
+<rect class="key" x="350" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="155">▽</text>
+<rect class="key" x="396" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="155">STUDIO</text>
+<rect class="key" x="442" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="155">▽</text>
+<rect class="key" x="488" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="155">▽</text>
+<rect class="key" x="534" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="155">▽</text>
+<rect class="key" x="580" y="134" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="155">▽</text>
+<rect class="key" x="28" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="201">▽</text>
+<rect class="key" x="74" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="201">1</text>
+<rect class="key" x="120" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="201">2</text>
+<rect class="key" x="166" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="201">3</text>
+<rect class="key" x="212" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="201">▽</text>
+<rect class="key" x="258" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="201">▽</text>
+<rect class="key" x="350" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="201">BOOT</text>
+<rect class="key" x="396" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="201">▽</text>
+<rect class="key" x="442" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="463" y="201">▽</text>
+<rect class="key" x="488" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="509" y="201">▽</text>
+<rect class="key" x="534" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="555" y="201">▽</text>
+<rect class="key" x="580" y="180" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="201">CLR</text>
+<rect class="key" x="28" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="49" y="247">▽</text>
+<rect class="key" x="74" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="95" y="247">▽</text>
+<rect class="key" x="120" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="141" y="247">▽</text>
+<rect class="key" x="166" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="187" y="247">▽</text>
+<rect class="key" x="212" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="233" y="247">▽</text>
+<rect class="key" x="258" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="279" y="247">▽</text>
+<rect class="key" x="350" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="371" y="247">▽</text>
+<rect class="key" x="396" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="417" y="247">▽</text>
+<rect class="key" x="580" y="226" width="42" height="42" rx="5"/>
+<text class="label" x="601" y="247">CLR_ALL</text>
 </g>
 </svg>

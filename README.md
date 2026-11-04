@@ -22,7 +22,7 @@ DYA Studio は ZMK Studio をベースに、
 1. 本リポジトリをビルドし、生成された `mona2_r-...uf2`（中央側＝右手）と `mona2_l-...uf2`（周辺側＝左手）をそれぞれの XIAO BLE に書き込みます。
 2. 中央側（右手）を **USB ケーブル** で PC に接続します。
 3. Chrome / Edge などの WebUSB 対応ブラウザで **[https://studio.dya.cormoran.works/](https://studio.dya.cormoran.works/)** を開きます。
-4. キーボード側で `BT` レイヤー(レイヤー6)を有効にし、レイヤー内の **`&studio_unlock`** キーを押してアンロック。
+4. キーボード側で **Qを長押し**して `BT` レイヤー(レイヤー6)に入り、**H** (`&studio_unlock`) を押してアンロック。
 5. DYA Studio 側で「Connect」を押し、USB デバイスとして mona2 を選択。
 6. キーマップ／トラックボール設定／バッテリ履歴を編集できます。
 
@@ -35,7 +35,7 @@ DYA Studio は ZMK Studio をベースに、
 | Studio 系 CONFIG (`CONFIG_ZMK_STUDIO`, `CONFIG_ZMK_BLE_MANAGEMENT`, `CONFIG_ZMK_BATTERY_HISTORY`, `CONFIG_ZMK_SETTINGS_RPC`, `CONFIG_ZMK_RUNTIME_INPUT_PROCESSOR`, `CONFIG_ZMK_RUNTIME_INPUT_PROCESSOR_STUDIO_RPC`) | `config/mona2_r.conf` |
 | トラックボール処理を Runtime Input Processor に置換 | `boards/shields/mona2/mona2.dtsi`, `mona2_r.overlay` |
 | `&studio_unlock` を `BT` レイヤーに配置 | `config/mona2.keymap` |
-| roBa と同じ7レイヤー構成 (`default_layer / NUM_SC_SYM / NUM_SYM / FUNC / MOUSE / ARROW_SCROLL / BT`) | `config/mona2.keymap` |
+| roBa と同じ7レイヤー構成をmoNa2の42キー配列に合わせて反映 (`default_layer / NUM_SC_SYM / NUM_SYM / FUNC / MOUSE / ARROW_SCROLL / BT`) | `config/mona2.keymap` |
 | `studio-rpc-usb-uart` snippet (中央側) | `build.yaml` |
 
 > **Note:**
