@@ -22,7 +22,7 @@ DYA Studio は ZMK Studio をベースに、
 1. 本リポジトリをビルドし、生成された `mona2_r-...uf2`（中央側＝右手）と `mona2_l-...uf2`（周辺側＝左手）をそれぞれの XIAO BLE に書き込みます。
 2. 中央側（右手）を **USB ケーブル** で PC に接続します。
 3. Chrome / Edge などの WebUSB 対応ブラウザで **[https://studio.dya.cormoran.works/](https://studio.dya.cormoran.works/)** を開きます。
-4. キーボード側で `BLE` レイヤー(レイヤー10/11)を有効にし、右下に配置した **`&studio_unlock`** キーを押してアンロック。
+4. キーボード側で `BT` レイヤー(レイヤー6)を有効にし、レイヤー内の **`&studio_unlock`** キーを押してアンロック。
 5. DYA Studio 側で「Connect」を押し、USB デバイスとして mona2 を選択。
 6. キーマップ／トラックボール設定／バッテリ履歴を編集できます。
 
@@ -34,8 +34,8 @@ DYA Studio は ZMK Studio をベースに、
 | DYA Studio モジュール 4 本を west.yml に追加 (ble-management / battery-history / settings-rpc / runtime-input-processor) | `config/west.yml` |
 | Studio 系 CONFIG (`CONFIG_ZMK_STUDIO`, `CONFIG_ZMK_BLE_MANAGEMENT`, `CONFIG_ZMK_BATTERY_HISTORY`, `CONFIG_ZMK_SETTINGS_RPC`, `CONFIG_ZMK_RUNTIME_INPUT_PROCESSOR`, `CONFIG_ZMK_RUNTIME_INPUT_PROCESSOR_STUDIO_RPC`) | `config/mona2_r.conf` |
 | トラックボール処理を Runtime Input Processor に置換 | `boards/shields/mona2/mona2.dtsi`, `mona2_r.overlay` |
-| `&studio_unlock` を `ble_win` / `ble_mac` レイヤー右上に配置 | `config/mona2.keymap` |
-| 全レイヤーに `display-name` を設定 (DYA Studio 上で `WIN / MAC / NUM_W / NUM_M / MOUSE_W / MOUSE_M / SCRL_W / SCRL_M / FN_W / FN_M / BLE_W / BLE_M` と表示) | `config/mona2.keymap` |
+| `&studio_unlock` を `BT` レイヤーに配置 | `config/mona2.keymap` |
+| roBa と同じ7レイヤー構成 (`default_layer / NUM_SC_SYM / NUM_SYM / FUNC / MOUSE / ARROW_SCROLL / BT`) | `config/mona2.keymap` |
 | `studio-rpc-usb-uart` snippet (中央側) | `build.yaml` |
 
 > **Note:**
