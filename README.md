@@ -6,7 +6,7 @@ DYA Studio は ZMK Studio をベースに、
 
 - キーマップ／レイヤーの GUI 編集
 - トラックボール (PMW3610) のスクロール量・軸反転・自動マウスレイヤーなど **Runtime Input Processor 経由での動的設定**
-- バッテリ履歴の閲覧
+- デバイス情報（ファームウェア、ハードウェア、バッテリー残量、稼働時間）
 - BLE プロファイル管理 / Settings RPC
 
 を Web から行えるようにした拡張版です。
@@ -24,15 +24,15 @@ DYA Studio は ZMK Studio をベースに、
 3. Chrome / Edge などの WebUSB 対応ブラウザで **[https://studio.dya.cormoran.works/](https://studio.dya.cormoran.works/)** を開きます。
 4. キーボード側で **Qを長押し**して `BT` レイヤー(レイヤー6)に入り、**H** (`&studio_unlock`) を押してアンロック。
 5. DYA Studio 側で「Connect」を押し、USB デバイスとして mona2 を選択。
-6. キーマップ／トラックボール設定／バッテリ履歴を編集できます。
+6. キーマップ／トラックボール設定／BLE プロファイル管理を行えます。「Troubleshooting」の Device Info でバッテリー残量を確認できます。
 
 ### このリポジトリで対応済みの内容
 
 | 対応項目 | ファイル / 箇所 |
 | --- | --- |
 | ZMK 本体を cormoran さんの fork (`v0.3-branch+dya`) に切替 | `config/west.yml` |
-| DYA Studio モジュール 4 本を west.yml に追加 (ble-management / battery-history / settings-rpc / runtime-input-processor) | `config/west.yml` |
-| Studio 系 CONFIG (`CONFIG_ZMK_STUDIO`, `CONFIG_ZMK_BLE_MANAGEMENT`, `CONFIG_ZMK_BATTERY_HISTORY`, `CONFIG_ZMK_SETTINGS_RPC`, `CONFIG_ZMK_RUNTIME_INPUT_PROCESSOR`, `CONFIG_ZMK_RUNTIME_INPUT_PROCESSOR_STUDIO_RPC`) | `config/mona2_r.conf` |
+| DYA Studio モジュールを west.yml に追加 (ble-management / device-info / settings-rpc / runtime-input-processor) | `config/west.yml` |
+| Studio 系 CONFIG (`CONFIG_ZMK_STUDIO`, `CONFIG_ZMK_DEVICE_INFO`, `CONFIG_ZMK_BLE_MANAGEMENT`, `CONFIG_ZMK_SETTINGS_RPC`, `CONFIG_ZMK_RUNTIME_INPUT_PROCESSOR` など) | `config/mona2_r.conf` |
 | トラックボール処理を Runtime Input Processor に置換 | `boards/shields/mona2/mona2.dtsi`, `mona2_r.overlay` |
 | `&studio_unlock` を `BT` レイヤーに配置 | `config/mona2.keymap` |
 | roBa と同じ7レイヤー構成をmoNa2の42キー配列に合わせて反映 (`default_layer / NUM_SC_SYM / NUM_SYM / FUNC / MOUSE / ARROW_SCROLL / BT`) | `config/mona2.keymap` |
