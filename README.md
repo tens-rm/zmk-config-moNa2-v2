@@ -34,6 +34,7 @@ DYA Studio は ZMK Studio をベースに、
 | ZMK 本体を cormoran さんの fork (`v0.3-branch+dya`) に切替 | `config/west.yml` |
 | DYA Studio モジュールを west.yml に追加 (ble-management / battery-history / device-info / settings-rpc / runtime-input-processor) | `config/west.yml` |
 | Studio 系 CONFIG (`CONFIG_ZMK_STUDIO`, `CONFIG_ZMK_BATTERY_HISTORY`, `CONFIG_ZMK_DEVICE_INFO`, `CONFIG_ZMK_BLE_MANAGEMENT` など) | `config/mona2_r.conf`, `config/mona2_l.conf` |
+| バッテリー履歴を左右間で中継する Split Relay | `config/mona2_r.conf`, `config/mona2_l.conf` |
 | トラックボール処理を Runtime Input Processor に置換 | `boards/shields/mona2/mona2.dtsi`, `mona2_r.overlay` |
 | `&studio_unlock` を `BT` レイヤーに配置 | `config/mona2.keymap` |
 | roBa と同じ7レイヤー構成をmoNa2の42キー配列に合わせて反映 (`default_layer / NUM_SC_SYM / NUM_SYM / FUNC / MOUSE / ARROW_SCROLL / BT`) | `config/mona2.keymap` |
