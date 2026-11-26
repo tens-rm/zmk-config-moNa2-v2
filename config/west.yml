@@ -24,10 +24,9 @@ manifest:
     - name: zmk-module-ble-management
       remote: cormoran
       revision: 851661c  # pin: v0.4移行(b7eccc3)の直前。fork v0.3-branch+dya 互換
-    # zmk-module-battery-history は使わないので無効化
-    # - name: zmk-module-battery-history
-    #   remote: cormoran
-    #   revision: main
+    - name: zmk-module-battery-history
+      remote: cormoran
+      revision: main
     - name: zmk-module-settings-rpc
       remote: cormoran
       revision: ad1c995  # pin: 現HEAD。fork互換（relay関数はfork側に存在）
